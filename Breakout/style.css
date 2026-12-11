@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Verdana, Helvetica, sans-serif;
+    color:paleturquoise;
+}
+body{
+    background-color: black;
+}
+#canvas{background: black;
+    border-radius: 10px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    border: 5px solid white;
+}
+
+.high-score{
+    position: absolute;
+    top:1.5rem;
+    width: 80%;
+    left: 10%;
+    text-align: center;
+}
+.reset{
+    cursor: pointer;
+    position: absolute;
+    top: 90%;
+    left: 10%;
+    width: 80%;
+    text-align: center;
+}
