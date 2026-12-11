@@ -1,0 +1,7 @@
+services:
+  app:
+    build: .
+    restart: always
+    labels:
+      - 'traefik.enable=true'
+      - 'DomainName=tadija-web22.kset.org'
