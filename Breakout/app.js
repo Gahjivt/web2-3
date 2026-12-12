@@ -239,14 +239,28 @@ function collisionDetection(){
             let b=bricks[c][r];
             if(b.status==1){
                 if(ball.x>=b.x && ball.x<=b.x+ brickWidth && ball.y>=b.y&& ball.y<=b.y+ brickHeight){
-                    //UDAR U liniju
+                    //pozicija loptice pri udarcu
                     let prevX=ball.x-ball.dx;
                     let prevY=ball.y-ball.dy;
-                    if((prevX<b.x || prevX>b.x+brickWidth) && (prevY<b.y || prevY>b.y+brickHeight)){
-                        ball.dx*=-1.1;
-                        ball.dy*=1.1;
+                    let fromSide=prevX<b.x || prevX>b.x+brickWidth; //true false je li udaren s boka
+                    let fromTopBottom=prevY<b.y || prevY>b.y+brickHeight; // gore dolje
+                    // UDAR U KUT
+                    if(fromSide && fromTopBottom){
+                        ball.dx*=-1.01;
+                        ball.dy*=-1.01;
                     }
-                    ball.dy*=-1;
+                    //UDAR U BOK
+                    else if(fromSide){
+                        ball.dx*=-1.01;
+                        ball.dy*=1.01;
+                    }
+                    //udar od dolje
+                    else{
+                        ball.dy*=-1;
+                    }
+                    //NOTE
+                    //Nisam znao kada ste napisali kut, odnosi li se na edge ili kada ste prevodili je doslo do greske pa sam implementirao oboje
+                    // lopta ubrza kada je kut i kada je brid
                     b.status=0;
                     score++;
                     if(score>highScore){
