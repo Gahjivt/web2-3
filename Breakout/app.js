@@ -258,8 +258,6 @@ function collisionDetection(){
                     else{
                         ball.dy*=-1;
                     }
-                    //NOTE
-                    //Nisam znao kada ste napisali kut, odnosi li se na edge ili kada ste prevodili je doslo do greske pa sam implementirao oboje
                     // lopta ubrza kada je kut i kada je brid
                     b.status=0;
                     score++;
