@@ -250,10 +250,10 @@ function collisionDetection(){
                         ball.dy*=-1.01;
                     }
                     //UDAR U BOK
-                    else if(fromSide){
-                        ball.dx*=-1.01;
-                        ball.dy*=1.01;
-                    }
+                    //else if(fromSide){
+                    //    ball.dx*=-1.01;
+                    //    ball.dy*=1.01;
+                    //}
                     //udar od dolje
                     else{
                         ball.dy*=-1;
