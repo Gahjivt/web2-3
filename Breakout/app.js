@@ -246,8 +246,8 @@ function collisionDetection(){
                     let fromTopBottom=prevY<b.y || prevY>b.y+brickHeight; // gore dolje
                     // UDAR U KUT
                     if(fromSide && fromTopBottom){
-                        ball.dx*=-1.01;
-                        ball.dy*=-1.01;
+                        ball.dx*=-1.05;
+                        ball.dy*=-1.05;
                     }
                     //UDAR U BOK
                     //else if(fromSide){
